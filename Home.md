@@ -13,3 +13,7 @@ Notebook
 - 📒 [Notebook con el código](../blob/main/newProyecto1%20(2).ipynb) 
 
 ## Etapa 2
+Video
+https://youtu.be/dlaGGojs-Hg
+
+
