@@ -11,3 +11,5 @@ https://youtu.be/8EmEgIYq6ck
 
 Notebook
 - 📒 [Notebook con el código](../blob/main/newProyecto1%20(2).ipynb) 
+
+## Etapa 2
