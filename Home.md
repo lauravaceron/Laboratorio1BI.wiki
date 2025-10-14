@@ -13,10 +13,10 @@ Notebook
 - 📒 [Notebook con el código](../blob/main/newProyecto1%20(2).ipynb) 
 
 ## Etapa 2
-Video
+* Video
 https://youtu.be/dlaGGojs-Hg
 
-Documento
+* Documento
 [Doc_Etapa2.pdf](https://github.com/user-attachments/files/22894685/Doc_Etapa2.pdf)
 
 [💻 Código](https://github.com/lauravaceron/Laboratorio1BI/tree/main)
