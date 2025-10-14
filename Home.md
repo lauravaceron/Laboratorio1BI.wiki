@@ -17,7 +17,7 @@ Notebook
 https://youtu.be/dlaGGojs-Hg
 
 * Documento
-[Doc_Etapa2.pdf](https://github.com/user-attachments/files/22894685/Doc_Etapa2.pdf)
+[Doc_Etapa2b.pdf](https://github.com/user-attachments/files/22894744/Doc_Etapa2b.pdf)
 
 * [💻 Código](https://github.com/lauravaceron/Laboratorio1BI/tree/main)
 
